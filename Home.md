@@ -1,19 +1,19 @@
-# Welcome to CMToolkit
+# Welcome to CMToolkit wiki
 
-This project can be improved on many points. To help you to contribute I will list some of them to make a clear roadmap for full concept map generation.
+Thank you for visiting this project and I'm inviting you for being part of this community. This project can be improved on many points, to help you contribute with this approach I will list some of the problems that can be solved and create a better version of this software.
 
 # Corpus
 
 The corpus used in this tool composed by scientific papers of the Software Test area. It means that this information may not be so accurate in other areas of computer science, therefore, we need to:
 - improve the coverage by adding more areas on the corpus
 
-Another aspect that must be improved about the corpus used is the annotation process. We need to create a more collaborative and reliable annotation process for ensuring the annotation quality and maintain the data open for the community. 
+Another aspect that can be improved is corpus annotation. We need to create a collaborative and reliable way for this community to annotate the rhetorical moves to produce a good corpus. This process must maintain the annotation quality and data open for the community. 
 - Create a collaborative and reliable annotation process
 
 Expand the annotation for other elements of a concept map is essential to provide a complete concept map generation. For this, we need that annotation process covers all the elements of the scientific concept map. 
 - Expand the annotation for all the elements of the Concept map
 
-Another option for expanding our corpus is using another approach like neural networks or another approach that needs less annotation. Feel free to contribute using this kind of technique.
+An option to reduce efforts in corpus annotation is using neural networks or other approaches that need less annotation. Feel free to contribute using this kind of technique.
 - Use neural networks or other emergent ideas
 
 
@@ -33,3 +33,5 @@ Our tools is on beta version, therefore, in this aspect the tool can be improved
 Another problem is configure the resources, it requires to change manually the path for files. I'm pretty sure that this is not a good way to use resources.
 - Create a better way for reference resources used. 
 
+We implemented the tool using Java (weka, stanfordNLP, java swing, etc.), however, a version of CMtookit must be created. Python is currently a powerful tool for natural language processing and many Artificial Intelligence tasks:
+- Create a python version of CMtoolkit Approach
